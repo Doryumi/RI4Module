@@ -1,0 +1,13 @@
+{
+  "name": "ri4module",
+  "version": "1.0.0",
+  "description": "Módulo de classes para gestão de empresa e clientes",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["empresa", "cliente", "telefone", "endereco"],
+  "author": "",
+  "license": "ISC"
+}
